@@ -1,5 +1,5 @@
 {
-  "name": "profile_hao",
+  "name": "alan-navarrete-profile",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -9,6 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "@tailwindcss/vite": "^4.2.1",
     "astro": "^5.17.1",
     "lucide-astro": "^0.556.0",

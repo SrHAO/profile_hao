@@ -1,0 +1,16 @@
+# Normalize line endings across the repository
+* text=auto eol=lf
+
+# Treat media and binary assets as binary (no text diff/merge)
+*.mp4 binary
+*.webm binary
+*.mov binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary

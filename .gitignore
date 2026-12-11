@@ -12,18 +12,38 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
-.env.production
+.env.*
+!.env.example
 
-# macOS-specific files
+# Vercel
+.vercel
+
+# duplicate nested repository (safety)
+profile_hao/
+
+# backups / temp files
+*.bak
+*.orig
+*.tmp
+
+# caches / coverage
+.eslintcache
+.cache/
+coverage/
+
+# OS files
 .DS_Store
+Thumbs.db
+Desktop.ini
 
 # jetbrains setting folder
 .idea/
 
+# VS Code (keep shared recommendations only)
+.vscode/*
+!.vscode/extensions.json
+
 # TODO notes
-TODO.md
-TODO-cvbutton.md
-TODO-sidebar.md
+TODO*.md

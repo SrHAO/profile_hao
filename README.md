@@ -1,4 +1,4 @@
-#  Portfolio Website Project 
+# Alan Navarrete — Portfolio Website
 This project is a personal portfolio website built using Astro, a modern web framework that allows for fast and efficient development of websites. The website features a responsive design, a carousel for showcasing projects, and a layout that includes a sidebar, header, and footer. The project utilizes various technologies such as Tailwind CSS for styling, Vite for building, and simple-icons for icons.
 
 ##  Features
@@ -63,6 +63,33 @@ To use the project, simply navigate to the website in your web browser. The webs
 ```
 
 ##  Screenshots
+
+##  Deployment
+
+The site is a static Astro build (`output: 'static'`) and is ready to deploy to Vercel.
+Everything related to the domain is driven by a single environment variable, so going
+to production later only requires small changes.
+
+### Vercel (Git integration)
+1. Import the repository `https://github.com/SrHAO/profile_hao` in Vercel.
+2. Framework preset: **Astro** (auto-detected). Build command: `npm run build`. Output directory: `dist`.
+3. Add environment variable `SITE_URL` (see `.env.example`) with the final domain, e.g. `https://alannavarrete.com`.
+4. Deploy.
+
+### Custom domain
+1. In Vercel → Project → **Settings → Domains**, add your domain (apex and/or `www`).
+2. Copy the DNS records Vercel shows and apply them at your registrar.
+   Typical values (always confirm in the Vercel dashboard):
+   - Apex `A` → `76.76.21.21`
+   - `www` `CNAME` → `cname.vercel-dns.com`
+3. Wait for DNS propagation; Vercel provisions HTTPS automatically.
+
+### Going to production later (only these steps)
+1. Update `SITE_URL` locally in `.env` and in Vercel → Settings → Environment Variables.
+2. Add the domain in Vercel and configure DNS as shown.
+3. Redeploy. Canonical URLs, `sitemap-index.xml` and `robots.txt` update automatically from `SITE_URL`.
+
+> `SITE_URL` is read in `astro.config.mjs` via Vite `loadEnv`. A placeholder (`https://example.com`) is used until the real domain is available.
 
 ##  Contributing
 Contributions are welcome and appreciated. To contribute, please fork the repository and submit a pull request with your changes.

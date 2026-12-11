@@ -122,6 +122,24 @@
   padding: 1rem 0;
 }
 
+.sidebar-logo-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-logo .brand-reg {
+  position: absolute;
+  top: -0.15rem;
+  right: -0.55rem;
+  font-size: 0.7rem;
+  line-height: 1;
+  font-weight: 700;
+  color: #aa0f30ee;
+  pointer-events: none;
+}
+
 .sidebar-logo-svg {
   color: #aa0f30ee;
   width: 70px;

@@ -15,7 +15,7 @@ interface Props {
 const {
   title,
   lang = "en",
-  description = "Web Developer Portfolio - Showcasing projects and skills",
+  description = "Portfolio of Alan Navarrete, Web Developer — projects, skills and services.",
 } = Astro.props;
 ---
 
@@ -30,6 +30,8 @@ const {
       type="image/svg+xml"
       href="/images/logosv-red.svg"
     />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0f172a" />
 
     <meta name="description" content={description} />
 
