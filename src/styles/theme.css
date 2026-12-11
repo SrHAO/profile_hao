@@ -1,0 +1,20 @@
+:root {
+  --bg-primary: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+}
+
+html.dark {
+  --bg-primary: #12151d;
+  --text-primary: #ffffff;
+  --text-secondary: #c5cad3;
+}
+
+html {
+  background-color: var(--bg-primary);
+}
+
+body {
+  background-color: transparent;
+  color: var(--text-primary);
+}

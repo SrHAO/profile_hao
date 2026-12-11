@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./animations.css";
+@import "./components.css";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Accessibility */
+:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+
+/*TechStack*/
+.tech-stack{
+padding:3rem 0;
+text-align:center;
+}
+
+.tech-title{
+margin-bottom:2rem;
+font-size:1.4rem;
+font-weight:600;
+}
+
+.tech-carousel{
+overflow:hidden;
+width:100%;
+}
+
+.tech-track{
+display:flex;
+gap:3rem;
+width:max-content;
+animation:tech-scroll 25s linear infinite;
+}
+
+.tech-icon svg{
+opacity:.8;
+transition:.3s ease;
+}
+
+@keyframes tech-scroll{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+/* Index p darker text */
+.index-p-text {
+  color: #1f2937 !important; 
+}
+
+.dark .index-p-text {
+  color: #f3f4f6 !important;
+}
+
+/* Site background video */
+.site-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.site-bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(1.05) saturate(0.75) contrast(0.75);
+}
+
+.site-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.60);
+}
+
+html.dark .site-bg-video {
+  filter: brightness(0.7) saturate(0.105);
+}
+
+html.dark .site-bg-overlay {
+  background: rgba(0, 0, 0, 0.75);
+}

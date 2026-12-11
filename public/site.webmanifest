@@ -1,0 +1,17 @@
+{
+  "name": "Alan Navarrete — Web Developer",
+  "short_name": "Alan Navarrete",
+  "description": "Portfolio of Alan Navarrete, Web Developer — projects, skills and services.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/images/logosv-red.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

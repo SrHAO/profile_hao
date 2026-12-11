@@ -1,0 +1,124 @@
+/* Tech Stack Carousel - Full Width Responsive Styles */
+
+.tech-stack {
+  width: 100%;
+  max-width: 100vw;
+  padding: 4rem 1rem;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.tech-title {
+  text-align: center;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin-bottom: 3rem;
+  background: linear-gradient(135deg, var(--text-primary), var(--text-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tech-carousel {
+  width: 100%;
+  max-width: 100vw;
+  height: clamp(132px, 22vw, 176px);
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.tech-track {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: clamp(1.1rem, 2.2vw, 1.65rem);
+  animation: infinite-scroll 40s linear infinite;
+  flex-wrap: nowrap;
+  width: max-content;
+}
+
+.tech-icon {
+  flex: 0 0 clamp(88px, 13.2vw, 110px);
+  height: clamp(88px, 13.2vw, 110px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-icon svg {
+  width: 60%;
+  height: 60%;
+}
+
+.github-purple svg {
+  fill: hsl(270, 89%, 42%) !important;
+}
+
+/* Infinite Scroll Animation */
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause animation on hover */
+.tech-carousel:hover .tech-track {
+  animation-play-state: paused;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .tech-stack {
+    padding: 2rem 0.5rem;
+  }
+  
+  .tech-carousel {
+    padding: 0 1rem;
+    height: clamp(110px, 27.5vw, 132px);
+  }
+  
+  .tech-icon {
+    flex: 0 0 clamp(77px, 17.6vw, 88px);
+    height: clamp(77px, 17.6vw, 88px);
+  }
+}
+
+@media (min-width: 1536px) {
+  .tech-stack {
+    padding: 5rem 2rem;
+    max-width: 1920px;
+  }
+  
+  .tech-carousel {
+    padding: 0 4rem;
+    height: 198px;
+  }
+  
+  .tech-track {
+    gap: 2.2rem;
+  }
+  
+  .tech-icon {
+    flex: 0 0 132px;
+    height: 132px;
+  }
+}
+
+/* Edge-to-edge on ultra-wide */
+@media (min-width: 2000px) {
+  .tech-carousel {
+    padding: 0 6rem;
+    margin: 0 -2rem;
+  }
+  
+  .tech-track {
+    gap: 2.75rem;
+  }
+}
+
